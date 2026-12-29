@@ -1,0 +1,6 @@
+@SampleLibPhoneNumber.WebApi_HostAddress = http://localhost:5227
+
+GET {{SampleLibPhoneNumber.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
