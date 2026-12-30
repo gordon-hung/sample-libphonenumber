@@ -1,5 +1,7 @@
 # sample-libphonenumber
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-libphonenumber)
+
 [English](README.md) | **繁體中文**
 
 使用 [`libphonenumber-csharp`](https://github.com/twcclegg/libphonenumber-csharp)（Google libphonenumber 的 C# 移植版）驗證與格式化電話號碼的精簡 .NET Web API 範例。

@@ -1,5 +1,7 @@
 # sample-libphonenumber
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-libphonenumber)
+
 **English** | [繁體中文](README.zh-TW.md)
 
 A minimal .NET Web API that validates and formats phone numbers with [`libphonenumber-csharp`](https://github.com/twcclegg/libphonenumber-csharp), the C# port of Google's libphonenumber.
