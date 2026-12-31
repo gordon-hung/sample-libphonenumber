@@ -31,6 +31,8 @@ dotnet build
 
 This repository has no test projects. At minimum, make sure `dotnet build` succeeds without new warnings.
 
+CI runs on GitHub Actions: `.github/workflows/sonarcloud.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
+
 ## Conventions
 
 - Follow the existing code style and `.editorconfig` (when present). Match the surrounding code before introducing new patterns.
