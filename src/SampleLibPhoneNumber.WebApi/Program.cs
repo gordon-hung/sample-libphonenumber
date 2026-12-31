@@ -62,4 +62,4 @@ app.MapGet("phone/Validate", ([FromQuery] string phone, [FromQuery] string defau
 .Produces<ErrorResponse>(StatusCodes.Status400BadRequest)
 .WithTags("phone");
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
