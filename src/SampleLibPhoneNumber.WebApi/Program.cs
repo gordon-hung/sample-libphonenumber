@@ -40,7 +40,7 @@ app.MapGet("phone/Validate", ([FromQuery] string phone, [FromQuery] string defau
             RFC3966 = phoneUtil.Format(numberProto, PhoneNumberFormat.RFC3966)
         });
     }
-    catch(ArgumentNullException ex)
+    catch (ArgumentException ex)
     {
         return Results.BadRequest(new ErrorResponse
         {
