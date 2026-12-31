@@ -21,17 +21,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 - Root namespace: `SampleLibPhoneNumber.*`. Keep namespaces aligned with project and folder names.
 - Projects:
   - `src/SampleLibPhoneNumber.WebApi/SampleLibPhoneNumber.WebApi.csproj` (web)
+  - `tests/SampleLibPhoneNumber.WebApiTests/SampleLibPhoneNumber.WebApiTests.csproj` (tests)
 
 ## Build and test
 
 ```bash
 dotnet restore
 dotnet build
+dotnet test
 ```
 
-This repository has no test projects. At minimum, make sure `dotnet build` succeeds without new warnings.
+Tests must stay isolated: start the app in memory through `WebApplicationFactory` and never connect to an external service. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
 
-CI runs on GitHub Actions: `.github/workflows/sonarcloud.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
+CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/sonarcloud.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
 
 ## Conventions
 

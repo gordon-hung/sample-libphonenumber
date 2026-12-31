@@ -1,6 +1,6 @@
 # sample-libphonenumber
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-libphonenumber)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-libphonenumber) [![codecov](https://codecov.io/github/gordon-hung/sample-libphonenumber/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-libphonenumber)
 
 [English](README.md) | **繁體中文**
 
@@ -21,8 +21,10 @@ API 文件透過 OpenAPI + Scalar 提供。
 
 ```
 sample-libphonenumber/
-└─ src/
-   └─ SampleLibPhoneNumber.WebApi/   Minimal API（Program.cs）
+├─ src/
+│  └─ SampleLibPhoneNumber.WebApi/   Minimal API（Program.cs）
+└─ tests/
+   └─ SampleLibPhoneNumber.WebApiTests/
 ```
 
 - 專案檔：`src/SampleLibPhoneNumber.WebApi/SampleLibPhoneNumber.WebApi.csproj`
@@ -43,6 +45,14 @@ dotnet restore
 dotnet build
 dotnet run --project src/SampleLibPhoneNumber.WebApi
 ```
+
+## 執行測試
+
+```bash
+dotnet test
+```
+
+`tests/SampleLibPhoneNumber.WebApiTests` 的測試在記憶體中執行 API。
 
 ## 給 AI agent
 

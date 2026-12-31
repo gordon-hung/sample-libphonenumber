@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/SampleLibPhoneNumber.WebApi/SampleLibPhoneNumber.WebApi.csproj" Id="be5fccd3-f111-41d6-9a98-d5fbcae2e93b" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SampleLibPhoneNumber.WebApiTests/SampleLibPhoneNumber.WebApiTests.csproj" />
+  </Folder>
 </Solution>

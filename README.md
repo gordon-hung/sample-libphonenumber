@@ -1,6 +1,6 @@
 # sample-libphonenumber
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-libphonenumber)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-libphonenumber) [![codecov](https://codecov.io/github/gordon-hung/sample-libphonenumber/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-libphonenumber)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -21,8 +21,10 @@ API documentation is available through OpenAPI + Scalar.
 
 ```
 sample-libphonenumber/
-└─ src/
-   └─ SampleLibPhoneNumber.WebApi/   minimal API (Program.cs)
+├─ src/
+│  └─ SampleLibPhoneNumber.WebApi/   minimal API (Program.cs)
+└─ tests/
+   └─ SampleLibPhoneNumber.WebApiTests/
 ```
 
 - Project file: `src/SampleLibPhoneNumber.WebApi/SampleLibPhoneNumber.WebApi.csproj`
@@ -43,6 +45,14 @@ dotnet restore
 dotnet build
 dotnet run --project src/SampleLibPhoneNumber.WebApi
 ```
+
+## Running the tests
+
+```bash
+dotnet test
+```
+
+The tests in `tests/SampleLibPhoneNumber.WebApiTests` run the API in memory.
 
 ## For AI agents
 
