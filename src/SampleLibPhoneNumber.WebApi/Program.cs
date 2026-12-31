@@ -2,6 +2,8 @@
 
 using PhoneNumbers;
 
+using SampleLibPhoneNumber.WebApi;
+
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -61,16 +63,3 @@ app.MapGet("phone/Validate", ([FromQuery] string phone, [FromQuery] string defau
 .WithTags("phone");
 
 app.Run();
-
-public class PhoneValidateResponse
-{
-    public string E164 { get; set; } = default!;
-    public string International { get; set; } = default!;
-    public string National { get; set; } = default!;
-    public string RFC3966 { get; set; } = default!;
-}
-
-public class ErrorResponse
-{
-    public string Message { get; set; } = default!;
-}
