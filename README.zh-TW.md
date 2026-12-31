@@ -1,6 +1,6 @@
 # sample-libphonenumber
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-libphonenumber) [![codecov](https://codecov.io/github/gordon-hung/sample-libphonenumber/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-libphonenumber)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-libphonenumber) [![codecov](https://codecov.io/github/gordon-hung/sample-libphonenumber/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-libphonenumber) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-libphonenumber&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-libphonenumber)
 
 [English](README.md) | **繁體中文**
 
